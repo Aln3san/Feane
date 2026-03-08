@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+/* start Stander */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(to right, rgb(0, 0, 0), rgb(80, 80, 80));
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.heading-font {
+  font-family: "Dancing Script", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+img {
+  width: 100%;
+  transition: 0.3s;
+}
+
+img:hover {
+  transform: scale(1.1);
+}
+
+
+/* end Stander */
+
+
+/* start header section */
+
+.header {
+  background-image: url(../images/hero-bg.jpg);
+}
+
+.header .navbar-brand {
+  font-size: 32px;
+
+}
+
+.header .nav-link {
+  color: #fff !important;
+  text-transform: uppercase;
+  transition: 0.5s;
+}
+
+.header .nav-link:hover {
+  color: #ffbe33 !important;
+}
+
+.header .icons a{
+  color: #fff;
+  text-decoration: none;
+}
+
+.header .icons svg {
+  cursor: pointer;
+}
+
+.header .icons svg:hover,.header .icons a:hover {
+  color: #ffbe33 !important;
+}
+
+.header .icons span {
+  position: relative;
+  top: -8px;
+  font-size: 13px;
+  margin-left: 2px;
+}
+
+@media (max-width:390px) {
+  .header .nav-link {
+    text-align: center;
+  }
+
+  .header .icons {
+    margin: auto;
+  }
+}
+
+/* end header section */
+
+
+/* start head section */
+
+.head {
+  background-image: url(../images/hero-bg.jpg);
+  background-size: cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.head .carousel-indicators {
+  align-items: center;
+}
+
+.head .carousel-indicators li {
+  margin-bottom: -150px;
+  background-color: #ffffff;
+  width: 12px;
+  height: 12px;
+  border-radius: 100%;
+  opacity: 1;
+}
+
+.head .carousel-indicators li.active {
+  width: 20px;
+  height: 20px;
+  background-color: #ffbe33;
+}
+
+/* end head section */
+
+
+/* start discount section */
+
+.discount .box {
+  background: #222831;
+  padding: 10px;
+  text-align: center;
+}
+
+.discount .img-box {
+  width: 175px;
+  margin: auto;
+}
+
+.discount .img-box img {
+  border: #ffbe33 3px solid;
+}
+
+.discount .text-box span {
+  font-size: 2.5rem;
+}
+
+/* end discount section */
+
+
+/* start our-food section */
+
+.our-food .box {
+  position: relative;
+  background: #222831;
+  border-radius: 20px;
+  height: 550px;
+}
+
+.our-food .img-box {
+  background: #f1f2f3;
+  height: 300px;
+  border-radius: 20px 20px 0 50px;
+  display: flex;
+  align-items: center;
+}
+
+.our-food .img-box img {
+  max-width: 100%;
+  max-height: 250px;
+}
+
+.our-food .cart-icon{
+  width: 40px;
+  height: 40px;
+  background: #ffbe33;
+  color: #fff;
+  padding: 5px;
+  border-radius: 50%;
+}
+
+/* end our-food section */
+
+
+/* start about section */
+
+.about {
+  background: #222831;
+  color: #ffffff;
+  padding: 90px 0;
+}
+
+.about .img-box img {
+  transform: scale(1);
+}
+
+@media (max-width:991px) {
+  .about {
+    text-align: center;
+  }
+}
+
+/* end about section */
+
+
+/* end book-table section */
+/* end book-table section */
+
+
+/* start footer section */
+
+footer {
+  background: #222831;
+  padding-top: 50px;
+}
+
+footer a {
+  color: #fff;
+}
+
+footer a:hover {
+  color: #ffbe33;
+  text-decoration: none;
+}
+
+footer .p {
+  color: #dbdbdb;
+}
+
+footer .social-media svg {
+  background: #fff;
+  color: #000;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+footer .social-media svg:hover {
+  color: #ffbe33;
+}
+
+/* end footer section */
